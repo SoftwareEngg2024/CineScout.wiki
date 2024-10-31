@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module core_algo</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title">core_algo</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:c%3A%5Cusers%5Cusr20%5Cdocuments%5Cseproj2-cinescout%5Csrc%5Ccore_algo.py">c:\users\usr20\documents\seproj2-cinescout\src\core_algo.py</a></td></tr></table>
+    <p><span class="code">This&nbsp;is&nbsp;where&nbsp;the&nbsp;core&nbsp;recommendation&nbsp;algorithm&nbsp;functions&nbsp;live.&nbsp;<br>
+core_algo&nbsp;recommends&nbsp;movies&nbsp;based&nbsp;on&nbsp;a&nbsp;movie&nbsp;list,&nbsp;and&nbsp;recommend_by_all_genres&nbsp;recommends&nbsp;based&nbsp;on&nbsp;a&nbsp;genre&nbsp;list.</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="csv.html">csv</a><br>
+</td><td class="multicolumn"></td><td class="multicolumn"></td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-core_algo"><strong>core_algo</strong></a>(list_movies)</dt><dd><span class="code">The&nbsp;core&nbsp;algorithm&nbsp;function,&nbsp;recommends&nbsp;based&nbsp;on&nbsp;list&nbsp;of&nbsp;movies<br>
+:param&nbsp;list&nbsp;list_movies:&nbsp;Input&nbsp;list&nbsp;of&nbsp;movies</span></dd></dl>
+ <dl><dt><a name="-keysort"><strong>keysort</strong></a>(title_tuple)</dt></dl>
+ <dl><dt><a name="-proc_movie_string"><strong>proc_movie_string</strong></a>(movie)</dt><dd><span class="code">Utility&nbsp;function&nbsp;to&nbsp;process&nbsp;movie&nbsp;string<br>
+:param&nbsp;str&nbsp;movie:&nbsp;Movie&nbsp;string</span></dd></dl>
+ <dl><dt><a name="-put_article_first"><strong>put_article_first</strong></a>(movtitle)</dt><dd><span class="code">Utility&nbsp;function&nbsp;to&nbsp;put&nbsp;title&nbsp;first<br>
+:param&nbsp;str&nbsp;movtitle:&nbsp;movie&nbsp;title&nbsp;in&nbsp;the&nbsp;format&nbsp;"English&nbsp;title",&nbsp;The&nbsp;(YYYY)</span></dd></dl>
+ <dl><dt><a name="-recommend_by_all_genres"><strong>recommend_by_all_genres</strong></a>(list_genres)</dt><dd><span class="code">Function&nbsp;for&nbsp;recommending&nbsp;movies&nbsp;by&nbsp;genres.&nbsp;Is&nbsp;invoked&nbsp;when&nbsp;user&nbsp;first&nbsp;creates&nbsp;account.<br>
+:param&nbsp;list&nbsp;list_genres:&nbsp;list&nbsp;of&nbsp;genres</span></dd></dl>
+ <dl><dt><a name="-search_year"><strong>search_year</strong></a>(year)</dt><dd><span class="code">Function&nbsp;to&nbsp;search&nbsp;movie&nbsp;in&nbsp;a&nbsp;specific&nbsp;year.<br>
+:param&nbsp;str&nbsp;year:&nbsp;Year&nbsp;to&nbsp;search</span></dd></dl>
+ <dl><dt><a name="-sort_year"><strong>sort_year</strong></a>(y_order)</dt><dd><span class="code">Function&nbsp;to&nbsp;sort&nbsp;movies&nbsp;by&nbsp;year<br>
+:param&nbsp;str&nbsp;y_order:&nbsp;can&nbsp;be&nbsp;'ascending'&nbsp;or&nbsp;'descending'</span></dd></dl>
+ <dl><dt><a name="-surprise_me"><strong>surprise_me</strong></a>(watched_list)</dt><dd><span class="code">Function&nbsp;for&nbsp;surprise-me&nbsp;frontend&nbsp;button<br>
+:param&nbsp;list&nbsp;watched_list:&nbsp;List&nbsp;ov&nbsp;movies&nbsp;already&nbsp;watched</span></dd></dl>
+</td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+    
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>csv_file</strong> = '../../data/movies.csv'</td></tr></table>
+</body></html>
